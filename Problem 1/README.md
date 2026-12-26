@@ -1,4 +1,13 @@
-# Problem Set 01: Paediatric Chest X-Ray Pneumonia Classification
+#Paediatric Chest X-Ray Pneumonia Classification using CNN
+
+
+## Problem statement
+The dataset comprises 5,863 JPEG X-Ray images and is categorised into two types (Pneumonia and Normal), organised into three folders: train, test, and val. Each folder contains subfolders for each image type.
+
+These chest X-ray images (anterior-posterior view) were sourced from paediatric patients aged one to five years at a renowned hospital. The X-rays were part of the routine clinical care of these patients. 
+
+As a data scientist working in the healthcare industry, your task is to develop a convolutional neural network (CNN) model that can classify medical images into their respective categories. The model should be able to accurately identify the type of medical image shown in an image, based on the image itself. 
+
 
 ## 1. Project Overview
 This project develops a custom **Convolutional Neural Network (CNN)** using TensorFlow/Keras in Google Colab to classify paediatric anterior-posterior chest X-ray images into two categories: **NORMAL** (`0`) and **PNEUMONIA** (`1`).
