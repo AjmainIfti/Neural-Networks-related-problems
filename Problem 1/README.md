@@ -19,7 +19,7 @@ Because this is a healthcare screening task, the pipeline prioritizes both stron
 
 ## 2. Dataset & Environment
 
-- **Dataset Source:** Provided course dataset via Google Drive (`FILE_ID: 1219EeGE1XTJVXYaulynJSa3BXGsbNCLx`)
+- **Dataset Source:** Provided course dataset via Google Drive (`FILE_ID: 1219EeGE1XTJVXYaulynJSa3BXGsbNCLx`). Additionally uploaded as a Release (v1.0-dataset - Problem 1 Dataset (Chest X-Ray))
 - **Total Images:** 5,863 JPEG anterior-posterior chest X-ray images from paediatric patients aged 1 to 5 years
 - **Original Directory Structure:** Organized into `train/`, `val/`, and `test/`, each containing `NORMAL/` and `PNEUMONIA/` subfolders
 - **Compute Environment:** Google Colab with **T4 GPU** acceleration (`Python 3.13`, TensorFlow/Keras, Scikit-learn, Matplotlib, Seaborn)
