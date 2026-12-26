@@ -1,5 +1,15 @@
 # Bank Marketing Term Deposit Prediction
 
+
+## Problem statement
+
+`The dataset comprises 5,863 JPEG X-Ray images and is categorised into two types (Pneumonia and Normal), organised into three folders: train, test, and val. Each folder contains subfolders for each image type.
+
+These chest X-ray images (anterior-posterior view) were sourced from paediatric patients aged one to five years at a renowned hospital. The X-rays were part of the routine clinical care of these patients. 
+
+As a data scientist working in the healthcare industry, your task is to develop a convolutional neural network (CNN) model that can classify medical images into their respective categories. The model should be able to accurately identify the type of medical image shown in an image, based on the image itself.`
+
+
 ## 1. Project Objective
 
 This project builds and evaluates binary classification models using **Logistic Regression** to predict whether a bank client will subscribe to a term deposit (`y: yes / no`) based on direct marketing campaign data (`bank-full.csv`).
